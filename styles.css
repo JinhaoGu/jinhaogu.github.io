@@ -89,5 +89,6 @@ h3 { margin-top: .3rem; max-width: 58rem; font-size: clamp(1.35rem, 2.55vw, 1.8r
 @media (max-width: 30rem) {
   .header-inner { flex-direction: column; align-items: flex-start; justify-content: center; gap: .05rem; padding-block: .65rem; }
   .hero-inner { padding-block: 2.5rem; }
+  .button { padding-inline: .7rem; }
   h1 { font-size: clamp(3rem, 14vw, 4.5rem); }
 }
