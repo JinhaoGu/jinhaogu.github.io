@@ -112,7 +112,7 @@
         <div class="demo-grid">
           <article class="demo" id="graph-demo" aria-labelledby="graph-title">
             <h3 id="graph-title">Comparing two graphs</h3>
-            <p>Change the estimate and see which terms contribute to the Graph GOSPA cost.</p>
+            <p>Change the estimated graph to see how each term affects the cost of pairing A with A, B with B, and C with C.</p>
             <div class="interactive" hidden>
               <canvas width="480" height="190" role="img" aria-label="Reference and estimated graphs"></canvas>
               <fieldset>
@@ -125,11 +125,11 @@
                 <div><dt>Missing edge</dt><dd data-cost="edge"></dd></div>
                 <div><dt>Edge to unmatched node</dt><dd data-cost="half"></dd></div>
               </dl>
-              <p class="total">Graph GOSPA cost <output aria-label="Graph GOSPA cost"></output></p>
+              <p class="total">Fixed-assignment cost <output aria-label="Fixed-assignment cost"></output></p>
             </div>
             <details>
               <summary>Model and parameters</summary>
-              <p>We hold the A–A, B–B and C–C assignments fixed and use identical attributes for each pair, so the attribute cost is zero. For undirected, unweighted graphs with <i>p</i> = 1, <i>c</i> = 4 and <i>ε</i> = 2, an unmatched node costs <i>c</i>/2, a missing edge between matched nodes costs <i>ε</i>, and an edge from a matched node to an unmatched node costs <i>ε</i>/2. This example evaluates the displayed assignment.</p>
+              <p>We hold the A–A, B–B and C–C assignments fixed and use identical attributes for each pair, so the attribute cost is zero. For undirected, unweighted graphs with <i>p</i> = 1, <i>c</i> = 4 and <i>ε</i> = 2, an unmatched node costs <i>c</i>/2, a missing edge between matched nodes costs <i>ε</i>, and an edge from a matched node to an unmatched node costs <i>ε</i>/2. The Graph GOSPA distance is the minimum cost over all possible assignments.</p>
               <a href="https://doi.org/10.1109/TSP.2024.3449091">Graph GOSPA paper</a>
             </details>
           </article>
