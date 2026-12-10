@@ -147,9 +147,10 @@ function initDetectionDemo(demo) {
     }
 
     offsetValue.textContent = `${offset} m`;
+    offsetInput.setAttribute("aria-valuetext", offsetValue.textContent);
     const secondDescription = hasMissed ? "The second object is missed." : "The second object is detected at its true position.";
     const falseDescription = hasFalse ? "There is one false detection at 20 metres." : "There are no false detections.";
-    canvas.setAttribute("aria-label", `The first detection is offset by ${offset} metres. ${secondDescription} ${falseDescription}`);
+    canvas.setAttribute("aria-label", `The first detection has a position offset of ${offset} m. ${secondDescription} ${falseDescription}`);
     showCosts(demo, costs, " m");
   }
 

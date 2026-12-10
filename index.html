@@ -7,7 +7,7 @@
   <meta name="theme-color" content="#fafbf9">
   <title>Jinhao Gu · Academic Homepage</title>
   <link rel="stylesheet" href="styles.css?v=4">
-  <script src="demos.js" defer></script>
+  <script src="demos.js?v=2" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -141,7 +141,7 @@
               <canvas width="480" height="190" role="img" aria-label="Object positions and detections along a line"></canvas>
               <fieldset>
                 <legend>Edit the detections</legend>
-                <label class="range-control" for="offset">First detection offset <span id="offset-value"></span>
+                <label class="range-control" for="offset">First detection offset <span id="offset-value" aria-hidden="true"></span>
                   <input type="range" id="offset" name="offset" min="0" max="3" step="0.5" value="1">
                 </label>
                 <label><input type="checkbox" name="missed"> Miss the second object</label>
