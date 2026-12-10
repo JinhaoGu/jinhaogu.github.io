@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Jinhao Gu’s research on graph metrics, molecular property prediction, and multi-object tracking.">
+  <meta name="theme-color" content="#15172b">
+  <title>Jinhao Gu · Academic Homepage</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="graph.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="masthead" id="top">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="#top">Jinhao Gu</a>
+      <nav aria-label="Main navigation">
+        <a href="#research">Research</a>
+        <a href="#publications">Publications</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="name">
+      <div class="wrap hero-inner">
+        <div>
+          <h1 id="name">Jinhao Gu</h1>
+          <p class="lead">I develop interpretable methods for comparing graphs and study how they can help predict molecular properties and evaluate tracking algorithms.</p>
+          <div class="hero-links">
+            <a href="https://orcid.org/0000-0003-4041-0429">ORCID</a>
+            <a href="https://github.com/JinhaoGu">GitHub</a>
+            <a href="https://livrepository.liverpool.ac.uk/3196939/">PhD thesis</a>
+          </div>
+        </div>
+        <figure class="graph">
+          <canvas width="800" height="480" id="graph-canvas" aria-hidden="true"></canvas>
+          <figcaption><span class="match-key"></span> Matched nodes <span class="unmatched-key"></span> Unmatched node</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <div class="wrap body-content">
+      <section class="section-layout" id="research" aria-labelledby="research-title">
+        <h2 id="research-title">Research</h2>
+        <div>
+          <p class="intro">My doctoral research at the University of Liverpool focused on measuring differences between graphs of unequal size and using those differences to model molecular properties.</p>
+          <dl class="topics">
+            <div><dt>Graph metrics</dt><dd>Node assignments and edge mismatches in graphs of different sizes.</dd></div>
+            <div><dt>Molecular prediction</dt><dd>Graph similarity functions for Gaussian process regression.</dd></div>
+            <div><dt>Tracking evaluation</dt><dd>GOSPA-based measures for evaluating sets of detections and trajectories.</dd></div>
+          </dl>
+          <a class="text-link" href="https://github.com/JinhaoGu/The-graph-GOSPA-metric">Graph GOSPA implementation on GitHub</a>
+        </div>
+      </section>
+
+      <section class="section-layout" id="publications" aria-labelledby="publications-title">
+        <div>
+          <h2 id="publications-title">Publications</h2>
+          <p class="section-note">Selected papers and thesis</p>
+        </div>
+        <ol class="publications">
+          <li class="publication">
+            <div class="paper-meta"><time datetime="2026">2026</time><span>IEEE Transactions on Signal and Information Processing over Networks</span></div>
+            <h3>A Family of Graph GOSPA Metrics for Graphs With Different Sizes</h3>
+            <p><strong>Jinhao Gu</strong>, Ángel F. García-Fernández, Robert E. Firth, Lennart Svensson</p>
+            <div class="paper-links"><a href="https://doi.org/10.1109/TSIPN.2026.3735539" aria-label="DOI for A Family of Graph GOSPA Metrics">DOI</a><a href="https://arxiv.org/abs/2506.17316" aria-label="Preprint for A Family of Graph GOSPA Metrics">arXiv</a></div>
+          </li>
+          <li class="publication">
+            <div class="paper-meta"><time datetime="2026">2026</time><span>IEEE Transactions on Aerospace and Electronic Systems</span></div>
+            <h3>GOSPA and T-GOSPA Quasi-Metrics for Evaluation of Multiobject Tracking Algorithms</h3>
+            <p>Ángel F. García-Fernández, <strong>Jinhao Gu</strong>, Lennart Svensson, Yuxuan Xia, Jan Krejčí, Oliver Kost, Ondřej Straka</p>
+            <div class="paper-links"><a href="https://doi.org/10.1109/TAES.2026.3686336" aria-label="DOI for GOSPA and T-GOSPA Quasi-Metrics">DOI</a><a href="https://arxiv.org/abs/2507.13706" aria-label="Preprint for GOSPA and T-GOSPA Quasi-Metrics">arXiv</a></div>
+          </li>
+          <li class="publication">
+            <div class="paper-meta"><time datetime="2026">2026</time><span>PhD thesis · University of Liverpool</span></div>
+            <h3>Graph Metrics and Their Applications in Molecular Property Prediction</h3>
+            <p><strong>Jinhao Gu</strong></p>
+            <div class="paper-links"><a href="https://livrepository.liverpool.ac.uk/3196939/">Thesis record</a></div>
+          </li>
+          <li class="publication">
+            <div class="paper-meta"><time datetime="2025">2025</time><span>European Signal Processing Conference (EUSIPCO)</span></div>
+            <h3>Graph GOSPA Similarity Function for Gaussian Process Regression on Graphs</h3>
+            <p><strong>Jinhao Gu</strong>, Ángel F. García-Fernández, Robert E. Firth</p>
+            <div class="paper-links"><a href="https://eurasip.org/Proceedings/Eusipco/Eusipco2025/pdfs/0002387.pdf">Proceedings PDF</a></div>
+          </li>
+          <li class="publication">
+            <div class="paper-meta"><time datetime="2024">2024</time><span>IEEE Transactions on Signal Processing</span></div>
+            <h3>Graph GOSPA Metric: A Metric to Measure the Discrepancy Between Graphs of Different Sizes</h3>
+            <p><strong>Jinhao Gu</strong>, Ángel F. García-Fernández, Robert E. Firth, Lennart Svensson</p>
+            <div class="paper-links"><a href="https://doi.org/10.1109/TSP.2024.3449091" aria-label="DOI for Graph GOSPA Metric">DOI</a><a href="https://arxiv.org/abs/2311.07596" aria-label="Preprint for Graph GOSPA Metric">arXiv</a><a href="https://github.com/JinhaoGu/The-graph-GOSPA-metric" aria-label="Code for Graph GOSPA Metric">Code</a></div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="section-layout contact" id="contact" aria-labelledby="contact-title">
+        <h2 id="contact-title">Contact</h2>
+        <div class="contact-links">
+          <a href="mailto:jinhgu@liverpool.ac.uk">jinhgu@liverpool.ac.uk</a>
+          <a href="https://orcid.org/0000-0003-4041-0429">ORCID</a>
+          <a href="https://github.com/JinhaoGu">GitHub</a>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="wrap footer"><span>Jinhao Gu</span><a href="#top">Back to top</a></footer>
+</body>
+</html>
