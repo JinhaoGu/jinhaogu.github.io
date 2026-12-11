@@ -41,7 +41,7 @@ nav a { text-decoration-color: #9daac1; }
 .section-block, .contact { padding-block: 1.6rem 1.75rem; border-top: 1px solid var(--line); }
 h2 { font-size: clamp(2.15rem, 5vw, 2.65rem); line-height: 1.02; letter-spacing: -.015em; margin-bottom: .9rem; }
 h3 { font-size: 1.02rem; line-height: 1.42; font-weight: 670; }
-.publications { list-style: none; margin: 0; padding: 0; }
+.publications, .education-list { list-style: none; margin: 0; padding: 0; }
 .publication { display: grid; grid-template-columns: 3.1rem minmax(0, 1fr); gap: .16rem .9rem; }
 .publication + .publication { margin-top: 1rem; }
 .paper-year { color: var(--muted); font-variant-numeric: tabular-nums; font-size: .92rem; line-height: 1.58; }
@@ -71,6 +71,9 @@ h3 { font-size: 1.02rem; line-height: 1.42; font-weight: 670; }
 .demo details { margin-top: .65rem; font-size: .92rem; }
 .demo summary { width: fit-content; color: var(--link); cursor: pointer; }
 .demo details p { margin: .35rem 0; color: var(--muted); }
+.education-entry { display: grid; grid-template-columns: 6rem minmax(0, 1fr); gap: .12rem .9rem; }
+.education-entry + .education-entry { margin-top: .9rem; }
+.education-entry p { color: var(--muted); font-size: .95rem; }
 .contact { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: .45rem 1.5rem; }
 .contact h2 { margin: 0; }
 .email { overflow-wrap: anywhere; }
@@ -83,5 +86,5 @@ h3 { font-size: 1.02rem; line-height: 1.42; font-weight: 670; }
 }
 @media (max-width: 30rem) {
   .profile-heading { flex-direction: column; align-items: flex-start; }
-  .publication { grid-template-columns: 1fr; }
+  .publication, .education-entry { grid-template-columns: 1fr; }
 }
