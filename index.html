@@ -6,24 +6,16 @@
   <meta name="description" content="Jinhao Gu’s research on graph metrics, molecular property prediction, and multi-object tracking.">
   <meta name="theme-color" content="#fdfdfb">
   <title>Jinhao Gu · Academic Homepage</title>
-  <link rel="stylesheet" href="styles.css?v=7">
+  <link rel="stylesheet" href="styles.css?v=8">
   <script src="demos.js?v=4" defer></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
   <main class="wrap" id="main">
     <header class="profile" id="research">
-      <div class="profile-heading">
-        <h1 id="name">Jinhao Gu</h1>
-        <nav aria-label="Main navigation">
-          <a href="#publications">Publications</a>
-          <a href="#demos">Demos</a>
-          <a href="#education">Education</a>
-          <a href="#contact">Contact</a>
-        </nav>
-      </div>
-      <p class="affiliation">PhD, University of Liverpool</p>
-      <p class="bio">I develop metrics for comparing graphs of different sizes. I use graph similarity in Gaussian process models to predict molecular properties and study how to evaluate multi-object tracking.</p>
+      <h1 id="name">Jinhao Gu</h1>
+      <p class="affiliation">PhD in Electrical Engineering<br>University of Liverpool</p>
+      <p class="bio">I study how to measure differences between graphs of different sizes. My work also looks at how graph similarity can help predict molecular properties and how to measure errors in multi-object tracking.</p>
       <ul class="profile-links" aria-label="CV and academic links">
         <li><a href="assets/Jinhao-Gu-CV.pdf" download>Download CV (PDF)</a></li>
         <li><a href="https://orcid.org/0000-0003-4041-0429">ORCID</a></li>
@@ -33,6 +25,13 @@
       </ul>
     </header>
 
+    <div class="research-index">
+      <nav aria-label="Main navigation">
+        <a href="#publications">Publications</a>
+        <a href="#demos">Demos</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
     <section class="section-block" id="publications" aria-labelledby="publications-title">
       <h2 id="publications-title">Selected publications</h2>
       <ol class="publications">
@@ -89,7 +88,7 @@
       <noscript><p>Enable JavaScript to run the examples.</p></noscript>
       <article class="demo" id="graph-demo" aria-labelledby="graph-title">
         <h3 id="graph-title">Comparing two graphs</h3>
-        <p>Change the estimated graph to see how each term affects the cost of pairing A with A, B with B, and C with C.</p>
+        <p>Add a node or remove an edge to see what each change costs when A, B and C stay paired with their counterparts.</p>
         <div class="interactive" hidden>
           <canvas width="480" height="190" role="img" aria-label="Reference and estimated graphs"></canvas>
           <div class="demo-controls">
@@ -174,6 +173,7 @@
       <h2 id="contact-title">Contact</h2>
       <a class="email" href="mailto:jinhgu@icloud.com">jinhgu@icloud.com</a>
     </section>
+    </div>
   </main>
   <footer class="wrap footer"><a href="#top">Back to top</a></footer>
 </body>
