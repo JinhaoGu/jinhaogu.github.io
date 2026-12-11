@@ -1,9 +1,9 @@
-const ink = "#263552";
-const green = "#475da2";
-const muted = "#526480";
-const line = "#a5b4d1";
-const amber = "#a5572b";
-const white = "#f6f8ff";
+const ink = "#212c28";
+const green = "#226854";
+const muted = "#53615b";
+const line = "#a5b4a8";
+const amber = "#9a4b26";
+const white = "#eef2eb";
 
 function segment(context, from, to, color, dashed = false) {
   context.strokeStyle = color;
