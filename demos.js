@@ -33,12 +33,12 @@ function circle(context, x, y, color, outlined = false) {
   context.stroke();
 }
 
-function showCosts(demo, costs, unit = "") {
+function showCosts(demo, costs) {
   for (const [key, cost] of Object.entries(costs)) {
-    demo.querySelector(`[data-cost="${key}"]`).textContent = cost + unit;
+    demo.querySelector(`[data-cost="${key}"]`).textContent = String(cost);
   }
   const total = Object.values(costs).reduce((sum, cost) => sum + cost, 0);
-  demo.querySelector("output").value = total + unit;
+  demo.querySelector("output").value = String(total);
 }
 
 function initGraphDemo(demo) {
@@ -143,15 +143,15 @@ function initDetectionDemo(demo) {
 
     for (const position of [0, 5, 10, 15, 20]) {
       segment(context, [x(position), 137], [x(position), 143], line);
-      label(context, position === 20 ? "20 m" : String(position), x(position), 164, muted);
+      label(context, String(position), x(position), 164, muted);
     }
 
-    offsetValue.textContent = `${offset} m`;
+    offsetValue.textContent = String(offset);
     offsetInput.setAttribute("aria-valuetext", offsetValue.textContent);
     const secondDescription = hasMissed ? "The second object is missed." : "The second object is detected at its true position.";
-    const falseDescription = hasFalse ? "There is one false detection at 20 metres." : "There are no false detections.";
-    canvas.setAttribute("aria-label", `The first detection has a position offset of ${offset} m. ${secondDescription} ${falseDescription}`);
-    showCosts(demo, costs, " m");
+    const falseDescription = hasFalse ? "There is one false detection at position 20." : "There are no false detections.";
+    canvas.setAttribute("aria-label", `The first detection has a position offset of ${offset}. ${secondDescription} ${falseDescription}`);
+    showCosts(demo, costs);
   }
 
   demo.addEventListener("input", render);
