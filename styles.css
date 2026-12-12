@@ -29,6 +29,11 @@ h1, h2 { font-family: var(--serif); font-weight: 400; }
 :target { scroll-margin-top: 1.1rem; padding-top: 1.1rem; border-top: 1px solid var(--line); }
 
 .profile { padding-block: clamp(2.25rem, 6vw, 4.25rem) 2rem; }
+.portrait { display: block; width: 11rem; height: auto; margin-bottom: 1.2rem; border-radius: .45rem; }
+@media (min-width: 22rem) and (max-width: 64.99rem) {
+  .portrait { float: right; width: clamp(5rem, 23vw, 8rem); margin: 0 0 .75rem .75rem; }
+  .bio { clear: both; }
+}
 h1 { font-size: clamp(3.6rem, 7vw, 5.1rem); letter-spacing: -.025em; line-height: .95; }
 nav, .profile-links, .paper-links { display: flex; flex-wrap: wrap; gap: .2rem 1.05rem; }
 nav, .profile-links { font-size: .95rem; }
@@ -115,7 +120,7 @@ nav a:hover { text-decoration: underline; }
 .profile-links a[download]:hover { background: #104a40; }
 .bio { line-height: 1.7; }
 .paper-links a, .profile-links a:not([download]) { text-decoration-color: #99b3aa; }
-@media (min-width: 65rem) and (min-height: 44rem) {
+@media (min-width: 65rem) and (min-height: 54rem) {
   .profile { position: sticky; top: 2rem; }
 }
 @media (max-width: 43rem) {
