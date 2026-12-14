@@ -100,7 +100,8 @@ nav a:hover { text-decoration: underline; }
 .profile-links li:first-child { flex-basis: 100%; margin-bottom: .45rem; font-weight: 650; }
 .paper-details h3, .thesis h3 { font: 500 clamp(1.2rem, 2vw, 1.36rem)/1.32 Georgia, serif; }
 .paper-authors { margin-top: .25rem; }
-.paper-links { margin-top: .3rem; }
+.paper-summary { margin-top: .55rem; font-size: .96rem; line-height: 1.6; text-wrap: pretty; }
+.paper-links { margin-top: .45rem; }
 .publication + .publication { margin-top: 1.1rem; padding-top: 1.1rem; border-top: 1px solid var(--line); }
 .paper-year { font-family: ui-monospace, monospace; font-size: .82rem; padding-top: .18rem; }
 @media (min-width: 65rem) {
@@ -120,7 +121,7 @@ nav a:hover { text-decoration: underline; }
 .profile-links a[download]:hover { background: #104a40; }
 .bio { line-height: 1.7; }
 .paper-links a, .profile-links a:not([download]) { text-decoration-color: #99b3aa; }
-@media (min-width: 65rem) and (min-height: 54rem) {
+@media (min-width: 65rem) and (min-height: 60rem) {
   .profile { position: sticky; top: 2rem; }
 }
 @media (max-width: 43rem) {

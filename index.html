@@ -6,7 +6,7 @@
   <meta name="description" content="Jinhao Gu’s research on graph metrics, molecular property prediction, and multi-object tracking.">
   <meta name="theme-color" content="#faf9f5">
   <title>Jinhao Gu · Academic Homepage</title>
-  <link rel="stylesheet" href="styles.css?v=10">
+  <link rel="stylesheet" href="styles.css?v=11">
   <script src="demos.js?v=5" defer></script>
 </head>
 <body id="top">
@@ -16,7 +16,7 @@
       <img class="portrait" src="assets/jinhao-gu.jpg" width="600" height="600" alt="Jinhao Gu">
       <h1 id="name">Jinhao Gu</h1>
       <p class="affiliation">PhD in Electrical Engineering<br>University of Liverpool</p>
-      <p class="bio">I study how to measure differences between graphs of different sizes. My work also looks at how graph similarity can help predict molecular properties and how to measure errors in multi-object tracking.</p>
+      <p class="bio">I develop metrics for comparing attributed graphs of different sizes. My research focuses on how node attributes and graph structure contribute to these distances, and how to use them in Gaussian process regression for molecular property prediction. I also study performance measures for multi-object tracking.</p>
       <ul class="profile-links" aria-label="CV and academic links">
         <li><a href="assets/Jinhao-Gu-CV.pdf" download>Download CV (PDF)</a></li>
         <li><a href="https://orcid.org/0000-0003-4041-0429">ORCID</a></li>
@@ -42,6 +42,7 @@
             <h3><a href="https://doi.org/10.1109/TSIPN.2026.3735539">A Family of Graph GOSPA Metrics for Graphs With Different Sizes</a></h3>
             <p class="paper-authors"><strong>Jinhao Gu</strong>, Ángel F. García-Fernández, Robert E. Firth, Lennart Svensson</p>
             <p class="paper-venue"><cite>IEEE Transactions on Signal and Information Processing over Networks</cite>, vol. 12, pp. 1162–1171.</p>
+            <p class="paper-summary">The original graph GOSPA metric ignores edges between two unmatched nodes. We introduce separate penalties for edges with one or two unmatched endpoints. In nearest-neighbour classification, the new family improved accuracy over graph GOSPA on four of six datasets and matched it on the other two.</p>
             <div class="paper-links"><a href="https://doi.org/10.1109/TSIPN.2026.3735539" aria-label="DOI for A Family of Graph GOSPA Metrics">DOI</a><a href="https://arxiv.org/abs/2506.17316" aria-label="Preprint for A Family of Graph GOSPA Metrics">arXiv</a><a href="https://github.com/JinhaoGu/Graph_GOSPA_family" aria-label="Code for A Family of Graph GOSPA Metrics">Code</a></div>
           </div>
         </li>
@@ -51,6 +52,7 @@
             <h3><a href="https://doi.org/10.1109/TAES.2026.3686336">GOSPA and T-GOSPA Quasi-Metrics for Evaluation of Multiobject Tracking Algorithms</a></h3>
             <p class="paper-authors">Ángel F. García-Fernández, <strong>Jinhao Gu</strong>, Lennart Svensson, Yuxuan Xia, Jan Krejčí, Oliver Kost, Ondřej Straka</p>
             <p class="paper-venue"><cite>IEEE Transactions on Aerospace and Electronic Systems</cite>, vol. 62, pp. 9631–9644.</p>
+            <p class="paper-summary">Standard GOSPA and T-GOSPA assign equal costs to missed objects and false detections. We introduce a parameter that lets these costs differ while preserving the triangle inequality. In our simulations, changing the relative cost of these errors reversed the ranking of the PMB and PMBM trackers in some scenarios.</p>
             <div class="paper-links"><a href="https://doi.org/10.1109/TAES.2026.3686336" aria-label="DOI for GOSPA and T-GOSPA Quasi-Metrics">DOI</a><a href="https://arxiv.org/abs/2507.13706" aria-label="Preprint for GOSPA and T-GOSPA Quasi-Metrics">arXiv</a></div>
           </div>
         </li>
@@ -60,6 +62,7 @@
             <h3><a href="https://eurasip.org/Proceedings/Eusipco/Eusipco2025/pdfs/0002387.pdf">Graph GOSPA Similarity Function for Gaussian Process Regression on Graphs</a></h3>
             <p class="paper-authors"><strong>Jinhao Gu</strong>, Ángel F. García-Fernández, Robert E. Firth</p>
             <p class="paper-venue"><cite>European Signal Processing Conference (EUSIPCO)</cite>, pp. 2387–2391.</p>
+            <p class="paper-summary">To predict molecular properties, we use graph GOSPA to define a similarity function for Gaussian process regression. It separates the contributions of atom types, unmatched atoms and bond mismatches. On Photoswitch, mean RMSE over 20 random splits was 21.44, compared with 23.42 for the strongest baseline, the Tanimoto kernel.</p>
             <div class="paper-links"><a href="https://eurasip.org/Proceedings/Eusipco/Eusipco2025/pdfs/0002387.pdf">Proceedings PDF</a><a href="https://github.com/JinhaoGu/GraphGOSPA-similarity" aria-label="Code for Graph GOSPA Similarity Function">Code</a></div>
           </div>
         </li>
@@ -69,6 +72,7 @@
             <h3><a href="https://doi.org/10.1109/TSP.2024.3449091">Graph GOSPA Metric: A Metric to Measure the Discrepancy Between Graphs of Different Sizes</a></h3>
             <p class="paper-authors"><strong>Jinhao Gu</strong>, Ángel F. García-Fernández, Robert E. Firth, Lennart Svensson</p>
             <p class="paper-venue"><cite>IEEE Transactions on Signal Processing</cite>, vol. 72, pp. 4037–4049.</p>
+            <p class="paper-summary">We compare graphs of unequal size by matching subsets of nodes and accounting for attribute differences, unmatched nodes and edge mismatches. A linear programming relaxation gives a lower bound that is itself a metric. On pairs of 100-node undirected graphs, it took 131 seconds of CPU time, compared with 2,550 seconds for the generalised chemical distance (GCD).</p>
             <div class="paper-links"><a href="https://doi.org/10.1109/TSP.2024.3449091" aria-label="DOI for Graph GOSPA Metric">DOI</a><a href="https://arxiv.org/abs/2311.07596" aria-label="Preprint for Graph GOSPA Metric">arXiv</a><a href="https://github.com/JinhaoGu/The-graph-GOSPA-metric" aria-label="Code for Graph GOSPA Metric">Code</a><a href="#graph-demo" aria-label="Graph GOSPA demo">Demo</a></div>
           </div>
         </li>
