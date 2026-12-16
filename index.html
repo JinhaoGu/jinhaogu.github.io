@@ -4,182 +4,196 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Jinhao Gu’s research on graph metrics, molecular property prediction, and multi-object tracking.">
-  <meta name="theme-color" content="#faf9f5">
+  <meta name="theme-color" content="#ffffff">
   <title>Jinhao Gu · Academic Homepage</title>
-  <link rel="stylesheet" href="styles.css?v=11">
+  <link rel="stylesheet" href="styles.css?v=12">
   <script src="demos.js?v=5" defer></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
+  <header class="masthead">
+    <nav class="wrap" aria-label="Main navigation">
+      <a class="home" href="#top">Jinhao’s homepage</a>
+      <a href="assets/Jinhao-Gu-CV.pdf">CV</a>
+      <a href="#publications">Publications</a>
+      <a href="#demos">Demos</a>
+      <a href="#education">Education</a>
+    </nav>
+  </header>
   <main class="wrap" id="main">
-    <header class="profile" id="research">
+    <aside class="profile" aria-label="Jinhao Gu">
       <img class="portrait" src="assets/jinhao-gu.jpg" width="600" height="600" alt="Jinhao Gu">
-      <h1 id="name">Jinhao Gu</h1>
-      <p class="affiliation">PhD in Electrical Engineering<br>University of Liverpool</p>
-      <p class="bio">I develop metrics for comparing attributed graphs of different sizes. My research focuses on how node attributes and graph structure contribute to these distances, and how to use them in Gaussian process regression for molecular property prediction. I also study performance measures for multi-object tracking.</p>
-      <ul class="profile-links" aria-label="CV and academic links">
-        <li><a href="assets/Jinhao-Gu-CV.pdf" download>Download CV (PDF)</a></li>
+      <div>
+        <p id="name">Jinhao Gu</p>
+        <p>PhD in Electrical Engineering<br>University of Liverpool</p>
+      </div>
+      <ul class="profile-links" aria-label="Contact and academic profiles">
+        <li id="contact"><a href="mailto:jinhgu@icloud.com">jinhgu@icloud.com</a></li>
         <li><a href="https://orcid.org/0000-0003-4041-0429">ORCID</a></li>
         <li><a href="https://dblp.org/pid/360/9821.html">DBLP</a></li>
         <li><a href="https://github.com/JinhaoGu">GitHub</a></li>
         <li><a href="#thesis">PhD thesis</a></li>
       </ul>
-    </header>
-
+    </aside>
     <div class="research-index">
-      <nav aria-label="Main navigation">
-        <a href="#publications">Publications</a>
-        <a href="#demos">Demos</a>
-        <a href="#education">Education</a>
-        <a href="#contact">Contact</a>
-      </nav>
-    <section class="section-block" id="publications" aria-labelledby="publications-title">
-      <h2 id="publications-title">Selected publications</h2>
-      <ol class="publications">
-        <li class="publication">
-          <time class="paper-year" datetime="2026">2026</time>
-          <div class="paper-details">
-            <h3><a href="https://doi.org/10.1109/TSIPN.2026.3735539">A Family of Graph GOSPA Metrics for Graphs With Different Sizes</a></h3>
-            <p class="paper-authors"><strong>Jinhao Gu</strong>, Ángel F. García-Fernández, Robert E. Firth, Lennart Svensson</p>
-            <p class="paper-venue"><cite>IEEE Transactions on Signal and Information Processing over Networks</cite>, vol. 12, pp. 1162–1171.</p>
-            <p class="paper-summary">The original graph GOSPA metric ignores edges between two unmatched nodes. We introduce separate penalties for edges with one or two unmatched endpoints. In nearest-neighbour classification, the new family improved accuracy over graph GOSPA on four of six datasets and matched it on the other two.</p>
-            <div class="paper-links"><a href="https://doi.org/10.1109/TSIPN.2026.3735539" aria-label="DOI for A Family of Graph GOSPA Metrics">DOI</a><a href="https://arxiv.org/abs/2506.17316" aria-label="Preprint for A Family of Graph GOSPA Metrics">arXiv</a><a href="https://github.com/JinhaoGu/Graph_GOSPA_family" aria-label="Code for A Family of Graph GOSPA Metrics">Code</a></div>
-          </div>
-        </li>
-        <li class="publication">
-          <time class="paper-year" datetime="2026">2026</time>
-          <div class="paper-details">
-            <h3><a href="https://doi.org/10.1109/TAES.2026.3686336">GOSPA and T-GOSPA Quasi-Metrics for Evaluation of Multiobject Tracking Algorithms</a></h3>
-            <p class="paper-authors">Ángel F. García-Fernández, <strong>Jinhao Gu</strong>, Lennart Svensson, Yuxuan Xia, Jan Krejčí, Oliver Kost, Ondřej Straka</p>
-            <p class="paper-venue"><cite>IEEE Transactions on Aerospace and Electronic Systems</cite>, vol. 62, pp. 9631–9644.</p>
-            <p class="paper-summary">Standard GOSPA and T-GOSPA assign equal costs to missed objects and false detections. We introduce a parameter that lets these costs differ while preserving the triangle inequality. In our simulations, changing the relative cost of these errors reversed the ranking of the PMB and PMBM trackers in some scenarios.</p>
-            <div class="paper-links"><a href="https://doi.org/10.1109/TAES.2026.3686336" aria-label="DOI for GOSPA and T-GOSPA Quasi-Metrics">DOI</a><a href="https://arxiv.org/abs/2507.13706" aria-label="Preprint for GOSPA and T-GOSPA Quasi-Metrics">arXiv</a></div>
-          </div>
-        </li>
-        <li class="publication">
-          <time class="paper-year" datetime="2025">2025</time>
-          <div class="paper-details">
-            <h3><a href="https://eurasip.org/Proceedings/Eusipco/Eusipco2025/pdfs/0002387.pdf">Graph GOSPA Similarity Function for Gaussian Process Regression on Graphs</a></h3>
-            <p class="paper-authors"><strong>Jinhao Gu</strong>, Ángel F. García-Fernández, Robert E. Firth</p>
-            <p class="paper-venue"><cite>European Signal Processing Conference (EUSIPCO)</cite>, pp. 2387–2391.</p>
-            <p class="paper-summary">To predict molecular properties, we use graph GOSPA to define a similarity function for Gaussian process regression. It separates the contributions of atom types, unmatched atoms and bond mismatches. On Photoswitch, mean RMSE over 20 random splits was 21.44, compared with 23.42 for the strongest baseline, the Tanimoto kernel.</p>
-            <div class="paper-links"><a href="https://eurasip.org/Proceedings/Eusipco/Eusipco2025/pdfs/0002387.pdf">Proceedings PDF</a><a href="https://github.com/JinhaoGu/GraphGOSPA-similarity" aria-label="Code for Graph GOSPA Similarity Function">Code</a></div>
-          </div>
-        </li>
-        <li class="publication">
-          <time class="paper-year" datetime="2024">2024</time>
-          <div class="paper-details">
-            <h3><a href="https://doi.org/10.1109/TSP.2024.3449091">Graph GOSPA Metric: A Metric to Measure the Discrepancy Between Graphs of Different Sizes</a></h3>
-            <p class="paper-authors"><strong>Jinhao Gu</strong>, Ángel F. García-Fernández, Robert E. Firth, Lennart Svensson</p>
-            <p class="paper-venue"><cite>IEEE Transactions on Signal Processing</cite>, vol. 72, pp. 4037–4049.</p>
-            <p class="paper-summary">We compare graphs of unequal size by matching subsets of nodes and accounting for attribute differences, unmatched nodes and edge mismatches. A linear programming relaxation gives a lower bound that is itself a metric. On pairs of 100-node undirected graphs, it took 131 seconds of CPU time, compared with 2,550 seconds for the generalised chemical distance (GCD).</p>
-            <div class="paper-links"><a href="https://doi.org/10.1109/TSP.2024.3449091" aria-label="DOI for Graph GOSPA Metric">DOI</a><a href="https://arxiv.org/abs/2311.07596" aria-label="Preprint for Graph GOSPA Metric">arXiv</a><a href="https://github.com/JinhaoGu/The-graph-GOSPA-metric" aria-label="Code for Graph GOSPA Metric">Code</a><a href="#graph-demo" aria-label="Graph GOSPA demo">Demo</a></div>
-          </div>
-        </li>
-      </ol>
-    </section>
+      <section id="research" aria-labelledby="intro-title">
+        <h1 id="intro-title">Presentation</h1>
+        <p>I received my PhD in Electrical Engineering from the <strong>University of Liverpool</strong> in 2026. My <a href="#thesis">doctoral research</a> focused on comparing graphs with different numbers of nodes and using these comparisons to predict molecular properties.</p>
+        <p>I develop graph metrics that quantify how much of the difference between two graphs comes from node attributes, unmatched nodes and changes in connectivity. I also study how the relative costs of missed detections and false alarms affect the evaluation of multi-object trackers.</p>
+        <a href="assets/Jinhao-Gu-CV.pdf" download>Download CV (PDF)</a>
+      </section>
 
-    <section class="section-block thesis" id="thesis" aria-labelledby="thesis-title">
-      <h2 id="thesis-title">Doctoral thesis</h2>
-      <div>
-        <h3>Graph Metrics and Their Applications in Molecular Property Prediction</h3>
-        <p class="paper-venue">PhD thesis, University of Liverpool, 2026.</p>
-        <a href="https://livrepository.liverpool.ac.uk/3196939/">University repository</a>
-      </div>
-    </section>
+      <section class="section-block" aria-labelledby="interests-title">
+        <h2 id="interests-title">Research interests</h2>
+        <ul class="interests">
+          <li>Graph matching and distance measures for attributed graphs</li>
+          <li>Gaussian process regression for molecular property prediction</li>
+          <li>Performance evaluation in multi-object tracking</li>
+        </ul>
+      </section>
 
-    <section class="section-block" id="demos" aria-labelledby="demos-title">
-      <h2 id="demos-title">Interactive demos</h2>
-      <noscript><p>Enable JavaScript to run the examples.</p></noscript>
-      <article class="demo" id="graph-demo" aria-labelledby="graph-title">
-        <h3 id="graph-title">Comparing two graphs</h3>
-        <p>Add a node or remove an edge to see what each change costs when A, B and C stay paired with their counterparts.</p>
-        <div class="interactive" hidden>
-          <canvas width="480" height="190" role="img" aria-label="Reference and estimated graphs"></canvas>
-          <div class="demo-controls">
-            <fieldset>
-              <legend>Edit the estimate</legend>
-              <label><input type="checkbox" name="extra-node" checked> Add node D and edge C–D</label>
-              <label><input type="checkbox" name="missing-edge"> Remove edge A–B</label>
-            </fieldset>
-            <dl class="costs">
-              <div><dt>Unmatched node</dt><dd data-cost="node"></dd></div>
-              <div><dt>Missing edge</dt><dd data-cost="edge"></dd></div>
-              <div><dt>Edge to unmatched node</dt><dd data-cost="half"></dd></div>
-            </dl>
-            <p class="total">Fixed-assignment cost <output aria-label="Fixed-assignment cost"></output></p>
-          </div>
+      <section class="section-block" id="publications" aria-labelledby="publications-title">
+        <h2 id="publications-title">Selected publications</h2>
+        <ol class="publications">
+          <li class="publication">
+            <time class="paper-year" datetime="2026">2026</time>
+            <div class="paper-details">
+              <h3><a href="https://doi.org/10.1109/TSIPN.2026.3735539">A Family of Graph GOSPA Metrics for Graphs With Different Sizes</a></h3>
+              <p class="paper-authors"><strong>Jinhao Gu</strong>, Ángel F. García-Fernández, Robert E. Firth, Lennart Svensson</p>
+              <p class="paper-venue"><cite>IEEE Transactions on Signal and Information Processing over Networks</cite>, vol. 12, pp. 1162–1171.</p>
+              <p class="paper-summary">The original graph GOSPA metric ignores edges between two unmatched nodes. We introduce separate penalties for edges with one or two unmatched endpoints. In nearest-neighbour classification, the new family improved accuracy over graph GOSPA on four of six datasets and matched it on the other two.</p>
+              <div class="paper-links"><a href="https://doi.org/10.1109/TSIPN.2026.3735539" aria-label="DOI for A Family of Graph GOSPA Metrics">DOI</a><a href="https://arxiv.org/abs/2506.17316" aria-label="Preprint for A Family of Graph GOSPA Metrics">arXiv</a><a href="https://github.com/JinhaoGu/Graph_GOSPA_family" aria-label="Code for A Family of Graph GOSPA Metrics">Code</a></div>
+            </div>
+          </li>
+          <li class="publication">
+            <time class="paper-year" datetime="2026">2026</time>
+            <div class="paper-details">
+              <h3><a href="https://doi.org/10.1109/TAES.2026.3686336">GOSPA and T-GOSPA Quasi-Metrics for Evaluation of Multiobject Tracking Algorithms</a></h3>
+              <p class="paper-authors">Ángel F. García-Fernández, <strong>Jinhao Gu</strong>, Lennart Svensson, Yuxuan Xia, Jan Krejčí, Oliver Kost, Ondřej Straka</p>
+              <p class="paper-venue"><cite>IEEE Transactions on Aerospace and Electronic Systems</cite>, vol. 62, pp. 9631–9644.</p>
+              <p class="paper-summary">Standard GOSPA and T-GOSPA assign equal costs to missed objects and false detections. We introduce a parameter that lets these costs differ while preserving the triangle inequality. In our simulations, changing the relative cost of these errors reversed the ranking of the PMB and PMBM trackers in some scenarios.</p>
+              <div class="paper-links"><a href="https://doi.org/10.1109/TAES.2026.3686336" aria-label="DOI for GOSPA and T-GOSPA Quasi-Metrics">DOI</a><a href="https://arxiv.org/abs/2507.13706" aria-label="Preprint for GOSPA and T-GOSPA Quasi-Metrics">arXiv</a></div>
+            </div>
+          </li>
+          <li class="publication">
+            <time class="paper-year" datetime="2025">2025</time>
+            <div class="paper-details">
+              <h3><a href="https://eurasip.org/Proceedings/Eusipco/Eusipco2025/pdfs/0002387.pdf">Graph GOSPA Similarity Function for Gaussian Process Regression on Graphs</a></h3>
+              <p class="paper-authors"><strong>Jinhao Gu</strong>, Ángel F. García-Fernández, Robert E. Firth</p>
+              <p class="paper-venue"><cite>European Signal Processing Conference (EUSIPCO)</cite>, pp. 2387–2391.</p>
+              <p class="paper-summary">To predict molecular properties, we use graph GOSPA to define a similarity function for Gaussian process regression. It separates the contributions of atom types, unmatched atoms and bond mismatches. On Photoswitch, mean RMSE over 20 random splits was 21.44, compared with 23.42 for the strongest baseline, the Tanimoto kernel.</p>
+              <div class="paper-links"><a href="https://eurasip.org/Proceedings/Eusipco/Eusipco2025/pdfs/0002387.pdf">Proceedings PDF</a><a href="https://github.com/JinhaoGu/GraphGOSPA-similarity" aria-label="Code for Graph GOSPA Similarity Function">Code</a></div>
+            </div>
+          </li>
+          <li class="publication">
+            <time class="paper-year" datetime="2024">2024</time>
+            <div class="paper-details">
+              <h3><a href="https://doi.org/10.1109/TSP.2024.3449091">Graph GOSPA Metric: A Metric to Measure the Discrepancy Between Graphs of Different Sizes</a></h3>
+              <p class="paper-authors"><strong>Jinhao Gu</strong>, Ángel F. García-Fernández, Robert E. Firth, Lennart Svensson</p>
+              <p class="paper-venue"><cite>IEEE Transactions on Signal Processing</cite>, vol. 72, pp. 4037–4049.</p>
+              <p class="paper-summary">We compare graphs of unequal size by matching subsets of nodes and accounting for attribute differences, unmatched nodes and edge mismatches. A linear programming relaxation gives a lower bound that is itself a metric. On pairs of 100-node undirected graphs, it took 131 seconds of CPU time, compared with 2,550 seconds for the generalised chemical distance (GCD).</p>
+              <div class="paper-links"><a href="https://doi.org/10.1109/TSP.2024.3449091" aria-label="DOI for Graph GOSPA Metric">DOI</a><a href="https://arxiv.org/abs/2311.07596" aria-label="Preprint for Graph GOSPA Metric">arXiv</a><a href="https://github.com/JinhaoGu/The-graph-GOSPA-metric" aria-label="Code for Graph GOSPA Metric">Code</a><a href="#graph-demo" aria-label="Graph GOSPA demo">Demo</a></div>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="section-block thesis" id="thesis" aria-labelledby="thesis-title">
+        <h2 id="thesis-title">Doctoral thesis</h2>
+        <div>
+          <h3>Graph Metrics and Their Applications in Molecular Property Prediction</h3>
+          <p class="paper-venue">PhD thesis, University of Liverpool, 2026.</p>
+          <a href="https://livrepository.liverpool.ac.uk/3196939/">University repository</a>
         </div>
-        <details>
-          <summary>Model and parameters</summary>
-          <p>We hold the A–A, B–B and C–C assignments fixed and use identical attributes for each pair, so the attribute cost is zero. For undirected, unweighted graphs with <i>p</i> = 1, <i>c</i> = 4 and <i>ε</i> = 2, an unmatched node costs <i>c</i>/2, a missing edge between matched nodes costs <i>ε</i>, and an edge from a matched node to an unmatched node costs <i>ε</i>/2. The Graph GOSPA distance is the minimum cost over all possible assignments.</p>
-          <a href="https://doi.org/10.1109/TSP.2024.3449091">Graph GOSPA paper</a>
-        </details>
-      </article>
+      </section>
 
-      <article class="demo" id="detection-demo" aria-labelledby="detection-title">
-        <h3 id="detection-title">Evaluating object detections</h3>
-        <p>Move a detection or change which objects are reported to see how GOSPA scores a single frame.</p>
-        <div class="interactive" hidden>
-          <canvas width="480" height="190" role="img" aria-label="Object positions and detections along a line"></canvas>
-          <div class="demo-controls">
-            <fieldset>
-              <legend>Edit the detections</legend>
-              <label class="range-control" for="offset">First detection offset <span id="offset-value" aria-hidden="true"></span>
-                <input type="range" id="offset" name="offset" min="0" max="3" step="0.5" value="1">
-              </label>
-              <label><input type="checkbox" name="missed"> Miss the second object</label>
-              <label><input type="checkbox" name="false" checked> Add a false detection</label>
-            </fieldset>
-            <dl class="costs">
-              <div><dt>Localisation</dt><dd data-cost="localisation"></dd></div>
-              <div><dt>Missed object</dt><dd data-cost="missed"></dd></div>
-              <div><dt>False detection</dt><dd data-cost="false"></dd></div>
-            </dl>
-            <p class="total">GOSPA distance <output aria-label="GOSPA distance"></output></p>
+      <section class="section-block" id="demos" aria-labelledby="demos-title">
+        <h2 id="demos-title">Interactive demos</h2>
+        <noscript><p>Enable JavaScript to run the examples.</p></noscript>
+        <article class="demo" id="graph-demo" aria-labelledby="graph-title">
+          <h3 id="graph-title">Comparing two graphs</h3>
+          <p>Add a node or remove an edge to see what each change costs when A, B and C stay paired with their counterparts.</p>
+          <div class="interactive" hidden>
+            <canvas width="480" height="190" role="img" aria-label="Reference and estimated graphs"></canvas>
+            <div class="demo-controls">
+              <fieldset>
+                <legend>Edit the estimate</legend>
+                <label><input type="checkbox" name="extra-node" checked> Add node D and edge C–D</label>
+                <label><input type="checkbox" name="missing-edge"> Remove edge A–B</label>
+              </fieldset>
+              <dl class="costs">
+                <div><dt>Unmatched node</dt><dd data-cost="node"></dd></div>
+                <div><dt>Missing edge</dt><dd data-cost="edge"></dd></div>
+                <div><dt>Edge to unmatched node</dt><dd data-cost="half"></dd></div>
+              </dl>
+              <p class="total">Fixed-assignment cost <output aria-label="Fixed-assignment cost"></output></p>
+            </div>
           </div>
-        </div>
-        <details>
-          <summary>Model and parameters</summary>
-          <p>This example uses one-dimensional positions and GOSPA with <i>p</i> = 1, <i>c</i> = 4 and <i>α</i> = 2. The only pairs within the cutoff are each object and its corresponding detection when present. An assigned pair contributes its position error. Each unassigned object or detection costs <i>c</i>/2.</p>
-          <a href="https://arxiv.org/abs/1601.05585">Original GOSPA paper</a>
-        </details>
-      </article>
-    </section>
+          <details>
+            <summary>Model and parameters</summary>
+            <p>We hold the A–A, B–B and C–C assignments fixed and use identical attributes for each pair, so the attribute cost is zero. For undirected, unweighted graphs with <i>p</i> = 1, <i>c</i> = 4 and <i>ε</i> = 2, an unmatched node costs <i>c</i>/2, a missing edge between matched nodes costs <i>ε</i>, and an edge from a matched node to an unmatched node costs <i>ε</i>/2. The Graph GOSPA distance is the minimum cost over all possible assignments.</p>
+            <a href="https://doi.org/10.1109/TSP.2024.3449091">Graph GOSPA paper</a>
+          </details>
+        </article>
 
-    <section class="section-block" id="education" aria-labelledby="education-title">
-      <h2 id="education-title">Education</h2>
-      <ul class="education-list" role="list">
-        <li class="education-entry">
-          <span class="paper-year"><time datetime="2021">2021</time>–<time datetime="2026">2026</time></span>
-          <div>
-            <h3>University of Liverpool</h3>
-            <p>PhD in Electrical Engineering</p>
+        <article class="demo" id="detection-demo" aria-labelledby="detection-title">
+          <h3 id="detection-title">Evaluating object detections</h3>
+          <p>Move a detection or change which objects are reported to see how GOSPA scores a single frame.</p>
+          <div class="interactive" hidden>
+            <canvas width="480" height="190" role="img" aria-label="Object positions and detections along a line"></canvas>
+            <div class="demo-controls">
+              <fieldset>
+                <legend>Edit the detections</legend>
+                <label class="range-control" for="offset">First detection offset <span id="offset-value" aria-hidden="true"></span>
+                  <input type="range" id="offset" name="offset" min="0" max="3" step="0.5" value="1">
+                </label>
+                <label><input type="checkbox" name="missed"> Miss the second object</label>
+                <label><input type="checkbox" name="false" checked> Add a false detection</label>
+              </fieldset>
+              <dl class="costs">
+                <div><dt>Localisation</dt><dd data-cost="localisation"></dd></div>
+                <div><dt>Missed object</dt><dd data-cost="missed"></dd></div>
+                <div><dt>False detection</dt><dd data-cost="false"></dd></div>
+              </dl>
+              <p class="total">GOSPA distance <output aria-label="GOSPA distance"></output></p>
+            </div>
           </div>
-        </li>
-        <li class="education-entry">
-          <span class="paper-year"><time datetime="2019">2019</time>–<time datetime="2021">2021</time></span>
-          <div>
-            <h3>University of New South Wales (UNSW)</h3>
-            <p>Master of Engineering Science in Electrical Engineering, with Distinction</p>
-          </div>
-        </li>
-        <li class="education-entry">
-          <span class="paper-year"><time datetime="2014">2014</time>–<time datetime="2018">2018</time></span>
-          <div>
-            <h3>University of Science and Technology of China (USTC)</h3>
-            <p>Bachelor of Engineering in Electronic Science and Technology</p>
-          </div>
-        </li>
-      </ul>
-    </section>
+          <details>
+            <summary>Model and parameters</summary>
+            <p>This example uses one-dimensional positions and GOSPA with <i>p</i> = 1, <i>c</i> = 4 and <i>α</i> = 2. The only pairs within the cutoff are each object and its corresponding detection when present. An assigned pair contributes its position error. Each unassigned object or detection costs <i>c</i>/2.</p>
+            <a href="https://arxiv.org/abs/1601.05585">Original GOSPA paper</a>
+          </details>
+        </article>
+      </section>
 
-    <section class="contact" id="contact" aria-labelledby="contact-title">
-      <h2 id="contact-title">Contact</h2>
-      <a class="email" href="mailto:jinhgu@icloud.com">jinhgu@icloud.com</a>
-    </section>
+      <section class="section-block" id="education" aria-labelledby="education-title">
+        <h2 id="education-title">Education</h2>
+        <ul class="education-list" role="list">
+          <li class="education-entry">
+            <span class="paper-year"><time datetime="2021">2021</time>–<time datetime="2026">2026</time></span>
+            <div>
+              <h3>University of Liverpool</h3>
+              <p>PhD in Electrical Engineering</p>
+            </div>
+          </li>
+          <li class="education-entry">
+            <span class="paper-year"><time datetime="2019">2019</time>–<time datetime="2021">2021</time></span>
+            <div>
+              <h3>University of New South Wales (UNSW)</h3>
+              <p>Master of Engineering Science in Electrical Engineering, with Distinction</p>
+            </div>
+          </li>
+          <li class="education-entry">
+            <span class="paper-year"><time datetime="2014">2014</time>–<time datetime="2018">2018</time></span>
+            <div>
+              <h3>University of Science and Technology of China (USTC)</h3>
+              <p>Bachelor of Engineering in Electronic Science and Technology</p>
+            </div>
+          </li>
+        </ul>
+      </section>
     </div>
   </main>
-  <footer class="wrap footer"><a href="#top">Back to top</a></footer>
+  <footer><div class="wrap">© Jinhao Gu <a href="#top">Back to top</a></div></footer>
 </body>
 </html>
