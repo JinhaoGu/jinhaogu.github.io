@@ -65,8 +65,8 @@ function initGraphDemo(demo) {
     };
 
     context.clearRect(0, 0, canvas.width, canvas.height);
-    label(context, chinese ? "参考图" : "Reference", 113, 32);
-    label(context, chinese ? "估计图" : "Estimate", 339, 32);
+    label(context, chinese ? "原图" : "Reference", 113, 32);
+    label(context, chinese ? "修改后" : "Estimate", 339, 32);
     segment(context, [239, 49], [239, 163], line);
 
     segment(context, reference[0], reference[1], hasMissing ? amber : green, hasMissing);
@@ -93,10 +93,10 @@ function initGraphDemo(demo) {
       ? (chinese ? "未匹配的节点 D 与 C 相连。" : "Node D is unmatched and connected to C.")
       : (chinese ? "所有节点均已匹配。" : "All nodes are matched.");
     const edgeDescription = hasMissing
-      ? (chinese ? "估计图中缺少边 A–B。" : "Edge A–B is missing from the estimate.")
+      ? (chinese ? "右图已删除边 A–B。" : "Edge A–B is missing from the estimate.")
       : (chinese ? "两个图都包含边 A–B。" : "Edge A–B is present in both graphs.");
     canvas.setAttribute("aria-label", chinese
-      ? `参考图和估计图的 A、B、C 分别匹配。${extraDescription}${edgeDescription}`
+      ? `左右两图中的 A、B、C 分别与同名节点配对。${extraDescription}${edgeDescription}`
       : `Nodes A, B and C match between the reference and estimate. ${extraDescription} ${edgeDescription}`);
     showCosts(demo, costs);
   }
@@ -157,10 +157,10 @@ function initDetectionDemo(demo) {
     offsetValue.textContent = String(offset);
     offsetInput.setAttribute("aria-valuetext", offsetValue.textContent);
     const secondDescription = hasMissed
-      ? (chinese ? "第二个目标漏检。" : "The second object is missed.")
+      ? (chinese ? "未检测到第二个目标。" : "The second object is missed.")
       : (chinese ? "第二个目标的检测位置准确。" : "The second object is detected at its true position.");
     const falseDescription = hasFalse
-      ? (chinese ? "位置 20 处有一次误报。" : "There is one false detection at position 20.")
+      ? (chinese ? "在位置 20 处多报了一个目标。" : "There is one false detection at position 20.")
       : (chinese ? "没有误报。" : "There are no false detections.");
     canvas.setAttribute("aria-label", chinese
       ? `第一个检测点的位置偏移为 ${offset}。${secondDescription}${falseDescription}`
