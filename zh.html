@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Jinhao Gu 的学术主页，介绍图度量、分子性质预测及多目标跟踪评估方面的研究。">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="alternate" hreflang="en" href="https://jinhaogu.github.io/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://jinhaogu.github.io/zh.html">
+  <title>Jinhao Gu · 学术主页</title>
+  <link rel="stylesheet" href="styles.css?v=13">
+  <script src="demos.js?v=6" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">跳至正文</a>
+  <header class="masthead">
+    <nav class="wrap" aria-label="主导航">
+      <a class="home" href="#top">Jinhao Gu 的学术主页</a>
+      <a href="assets/Jinhao-Gu-CV.pdf">简历</a>
+      <a href="#publications">论文</a>
+      <a href="#demos">演示</a>
+      <a href="#education">教育经历</a>
+      <a class="language" href="./" lang="en" hreflang="en">English</a>
+    </nav>
+  </header>
+  <main class="wrap" id="main">
+    <aside class="profile" aria-label="Jinhao Gu">
+      <img class="portrait" src="assets/jinhao-gu.jpg" width="600" height="600" alt="Jinhao Gu">
+      <div>
+        <p id="name">Jinhao Gu</p>
+        <p>电气工程博士<br>利物浦大学</p>
+      </div>
+      <ul class="profile-links" aria-label="联系方式与学术档案">
+        <li id="contact"><a href="mailto:jinhgu@icloud.com">jinhgu@icloud.com</a></li>
+        <li><a href="https://orcid.org/0000-0003-4041-0429">ORCID</a></li>
+        <li><a href="https://dblp.org/pid/360/9821.html">DBLP</a></li>
+        <li><a href="https://github.com/JinhaoGu">GitHub</a></li>
+        <li><a href="#thesis">博士论文</a></li>
+      </ul>
+    </aside>
+    <div class="research-index">
+      <section id="research" aria-labelledby="intro-title">
+        <h1 id="intro-title">个人简介</h1>
+        <p>我于 2026 年获<strong>利物浦大学</strong>电气工程博士学位。我的<a href="#thesis">博士研究</a>探讨如何比较节点数量不同的图，以及如何利用图之间的相似性预测分子性质。</p>
+        <p>我研究如何将两个图之间的差异分解为节点属性差异、未匹配节点和连接关系变化所产生的代价。在多目标跟踪方面，我关注漏检与误报的相对代价如何影响算法的性能评价。</p>
+        <a href="assets/Jinhao-Gu-CV.pdf" download>下载英文简历（PDF）</a>
+      </section>
+
+      <section class="section-block" aria-labelledby="interests-title">
+        <h2 id="interests-title">研究方向</h2>
+        <ul class="interests">
+          <li>属性图的匹配与距离度量</li>
+          <li>基于高斯过程回归的分子性质预测</li>
+          <li>多目标跟踪算法的性能评估</li>
+        </ul>
+      </section>
+
+      <section class="section-block" id="publications" aria-labelledby="publications-title">
+        <h2 id="publications-title">代表性论文</h2>
+        <ol class="publications">
+          <li class="publication">
+            <time class="paper-year" datetime="2026">2026</time>
+            <div class="paper-details">
+              <h3><a href="https://doi.org/10.1109/TSIPN.2026.3735539">A Family of Graph GOSPA Metrics for Graphs With Different Sizes</a></h3>
+              <p class="paper-authors"><strong>Jinhao Gu</strong>, Ángel F. García-Fernández, Robert E. Firth, Lennart Svensson</p>
+              <p class="paper-venue"><cite>IEEE Transactions on Signal and Information Processing over Networks</cite>, vol. 12, pp. 1162–1171.</p>
+              <p class="paper-summary">原始图 GOSPA 度量忽略了两个未匹配节点之间的边。我们根据一条边有一个还是两个端点未匹配，分别设定惩罚权重。在六个数据集的近邻分类实验中，新方法在四个数据集上的准确率高于原始图 GOSPA，在另外两个数据集上与其持平。</p>
+              <div class="paper-links"><a href="https://doi.org/10.1109/TSIPN.2026.3735539">DOI</a><a href="https://arxiv.org/abs/2506.17316">arXiv</a><a href="https://github.com/JinhaoGu/Graph_GOSPA_family">代码</a></div>
+            </div>
+          </li>
+          <li class="publication">
+            <time class="paper-year" datetime="2026">2026</time>
+            <div class="paper-details">
+              <h3><a href="https://doi.org/10.1109/TAES.2026.3686336">GOSPA and T-GOSPA Quasi-Metrics for Evaluation of Multiobject Tracking Algorithms</a></h3>
+              <p class="paper-authors">Ángel F. García-Fernández, <strong>Jinhao Gu</strong>, Lennart Svensson, Yuxuan Xia, Jan Krejčí, Oliver Kost, Ondřej Straka</p>
+              <p class="paper-venue"><cite>IEEE Transactions on Aerospace and Electronic Systems</cite>, vol. 62, pp. 9631–9644.</p>
+              <p class="paper-summary">标准 GOSPA 和 T-GOSPA 对漏检与误报赋予相同的代价。我们引入一个参数，在保持三角不等式成立的前提下，允许两类错误具有不同的代价。在部分仿真场景中，调整这一参数会使 PMB 与 PMBM 两种跟踪算法的排名发生逆转。</p>
+              <div class="paper-links"><a href="https://doi.org/10.1109/TAES.2026.3686336">DOI</a><a href="https://arxiv.org/abs/2507.13706">arXiv</a></div>
+            </div>
+          </li>
+          <li class="publication">
+            <time class="paper-year" datetime="2025">2025</time>
+            <div class="paper-details">
+              <h3><a href="https://eurasip.org/Proceedings/Eusipco/Eusipco2025/pdfs/0002387.pdf">Graph GOSPA Similarity Function for Gaussian Process Regression on Graphs</a></h3>
+              <p class="paper-authors"><strong>Jinhao Gu</strong>, Ángel F. García-Fernández, Robert E. Firth</p>
+              <p class="paper-venue"><cite>European Signal Processing Conference (EUSIPCO)</cite>, pp. 2387–2391.</p>
+              <p class="paper-summary">为了预测分子性质，我们基于图 GOSPA 构建了用于高斯过程回归的相似度函数，可以分别分析原子类型、未匹配原子和化学键差异的影响。在 Photoswitch 数据集上，经过 20 次随机划分，我们的方法平均均方根误差（RMSE）为 21.44，表现最好的基线方法 Tanimoto 核为 23.42。</p>
+              <div class="paper-links"><a href="https://eurasip.org/Proceedings/Eusipco/Eusipco2025/pdfs/0002387.pdf">会议论文 PDF</a><a href="https://github.com/JinhaoGu/GraphGOSPA-similarity">代码</a></div>
+            </div>
+          </li>
+          <li class="publication">
+            <time class="paper-year" datetime="2024">2024</time>
+            <div class="paper-details">
+              <h3><a href="https://doi.org/10.1109/TSP.2024.3449091">Graph GOSPA Metric: A Metric to Measure the Discrepancy Between Graphs of Different Sizes</a></h3>
+              <p class="paper-authors"><strong>Jinhao Gu</strong>, Ángel F. García-Fernández, Robert E. Firth, Lennart Svensson</p>
+              <p class="paper-venue"><cite>IEEE Transactions on Signal Processing</cite>, vol. 72, pp. 4037–4049.</p>
+              <p class="paper-summary">为比较规模不同的图，我们对部分节点进行匹配，分别计算属性差异、未匹配节点和边不匹配的代价。通过线性规划松弛得到的距离下界本身也满足度量公理。在比较两个各含 100 个节点的无向图时，松弛算法的 CPU 耗时约为 131 秒，广义化学距离（GCD）算法则约为 2,550 秒。</p>
+              <div class="paper-links"><a href="https://doi.org/10.1109/TSP.2024.3449091">DOI</a><a href="https://arxiv.org/abs/2311.07596">arXiv</a><a href="https://github.com/JinhaoGu/The-graph-GOSPA-metric">代码</a><a href="#graph-demo">交互演示</a></div>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="section-block thesis" id="thesis" aria-labelledby="thesis-title">
+        <h2 id="thesis-title">博士论文</h2>
+        <div>
+          <h3>Graph Metrics and Their Applications in Molecular Property Prediction</h3>
+          <p class="paper-venue">利物浦大学博士论文，2026 年。</p>
+          <a href="https://livrepository.liverpool.ac.uk/3196939/">利物浦大学论文库</a>
+        </div>
+      </section>
+
+      <section class="section-block" id="demos" aria-labelledby="demos-title">
+        <h2 id="demos-title">交互演示</h2>
+        <noscript><p>请启用 JavaScript 以运行交互演示。</p></noscript>
+        <article class="demo" id="graph-demo" aria-labelledby="graph-title">
+          <h3 id="graph-title">比较两个图</h3>
+          <p>保持 A、B、C 与另一张图中的同名节点一一匹配，添加节点或删除边，观察各项代价如何变化。</p>
+          <div class="interactive" hidden>
+            <canvas width="480" height="190" role="img" aria-label="参考图与估计图"></canvas>
+            <div class="demo-controls">
+              <fieldset>
+                <legend>修改估计图</legend>
+                <label><input type="checkbox" name="extra-node" checked> 添加节点 D 和边 C–D</label>
+                <label><input type="checkbox" name="missing-edge"> 删除边 A–B</label>
+              </fieldset>
+              <dl class="costs">
+                <div><dt>未匹配节点</dt><dd data-cost="node"></dd></div>
+                <div><dt>缺失的边</dt><dd data-cost="edge"></dd></div>
+                <div><dt>仅一个端点匹配的边</dt><dd data-cost="half"></dd></div>
+              </dl>
+              <p class="total">固定匹配下的总代价 <output aria-label="固定匹配下的总代价"></output></p>
+            </div>
+          </div>
+          <details>
+            <summary>模型与参数</summary>
+            <p>固定 A–A、B–B、C–C 三组匹配，每组节点的属性相同，因此属性差异代价为零。对无向无权图，取 <i>p</i> = 1、<i>c</i> = 4、<i>ε</i> = 2。每个未匹配节点的代价为 <i>c</i>/2，两个已匹配节点之间缺少一条边的代价为 <i>ε</i>，仅有一个端点匹配的边的代价为 <i>ε</i>/2。图 GOSPA 距离是所有可行匹配方案中的最小总代价。</p>
+            <a href="https://doi.org/10.1109/TSP.2024.3449091">图 GOSPA 论文</a>
+          </details>
+        </article>
+
+        <article class="demo" id="detection-demo" aria-labelledby="detection-title">
+          <h3 id="detection-title">评估目标检测结果</h3>
+          <p>拖动滑块调整检测位置，或勾选漏检与误报，观察单帧 GOSPA 距离的变化。</p>
+          <div class="interactive" hidden>
+            <canvas width="480" height="190" role="img" aria-label="一维空间中的目标位置与检测结果"></canvas>
+            <div class="demo-controls">
+              <fieldset>
+                <legend>调整检测结果</legend>
+                <label class="range-control" for="offset">第一个检测点的位置偏移 <span id="offset-value" aria-hidden="true"></span>
+                  <input type="range" id="offset" name="offset" min="0" max="3" step="0.5" value="1">
+                </label>
+                <label><input type="checkbox" name="missed"> 漏检第二个目标</label>
+                <label><input type="checkbox" name="false" checked> 增加一次误报</label>
+              </fieldset>
+              <dl class="costs">
+                <div><dt>定位误差</dt><dd data-cost="localisation"></dd></div>
+                <div><dt>漏检</dt><dd data-cost="missed"></dd></div>
+                <div><dt>误报</dt><dd data-cost="false"></dd></div>
+              </dl>
+              <p class="total">GOSPA 距离 <output aria-label="GOSPA 距离"></output></p>
+            </div>
+          </div>
+          <details>
+            <summary>模型与参数</summary>
+            <p>本例在一维空间中计算 GOSPA 距离，取 <i>p</i> = 1、<i>c</i> = 4、<i>α</i> = 2。每个目标的截断距离内只可能出现与它对应的检测点。匹配成功时，代价为位置误差。每次漏检或误报的代价为 <i>c</i>/2。</p>
+            <a href="https://arxiv.org/abs/1601.05585">GOSPA 原始论文</a>
+          </details>
+        </article>
+      </section>
+
+      <section class="section-block" id="education" aria-labelledby="education-title">
+        <h2 id="education-title">教育经历</h2>
+        <ul class="education-list" role="list">
+          <li class="education-entry">
+            <span class="paper-year"><time datetime="2021">2021</time>–<time datetime="2026">2026</time></span>
+            <div>
+              <h3>利物浦大学</h3>
+              <p>电气工程博士</p>
+            </div>
+          </li>
+          <li class="education-entry">
+            <span class="paper-year"><time datetime="2019">2019</time>–<time datetime="2021">2021</time></span>
+            <div>
+              <h3>新南威尔士大学（UNSW）</h3>
+              <p>工程科学硕士（电气工程方向），获优异等级（Distinction）</p>
+            </div>
+          </li>
+          <li class="education-entry">
+            <span class="paper-year"><time datetime="2014">2014</time>–<time datetime="2018">2018</time></span>
+            <div>
+              <h3>中国科学技术大学（USTC）</h3>
+              <p>电子科学与技术专业，工学学士</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+    </div>
+  </main>
+  <footer><div class="wrap">© Jinhao Gu <a href="#top">返回顶部</a></div></footer>
+</body>
+</html>

@@ -88,3 +88,13 @@ footer .wrap { display: flex; justify-content: space-between; }
   .demo canvas { max-width: 30rem; justify-self: center; }
   .publication, .education-entry { grid-template-columns: 1fr; }
 }
+
+.language { margin-left: auto; color: var(--link); }
+:lang(zh-Hans) body { font-family: system-ui, "PingFang SC", "Microsoft YaHei", sans-serif; }
+html:lang(zh-Hans) .research-index p { line-height: 1.8; }
+@media (max-width: 44rem) {
+  nav .home { flex-basis: auto; }
+  nav .language { order: -1; }
+  nav .home { order: -2; }
+  nav::after { content: ""; flex-basis: 100%; order: -1; }
+}
